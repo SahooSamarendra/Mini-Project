@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Editkaro.in Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Editkaro.in Portfolio</h1>
+    <p>Creative Video Editing & Social Media Marketing</p>
+    <nav>
+      <button class="filter-btn" data-category="all">All</button>
+      <button class="filter-btn" data-category="short">Short-form</button>
+      <button class="filter-btn" data-category="long">Long-form</button>
+      <button class="filter-btn" data-category="gaming">Gaming</button>
+      <button class="filter-btn" data-category="football">Football</button>
+      <button class="filter-btn" data-category="anime">Anime</button>
+      <button class="filter-btn" data-category="ads">Ads</button>
+      <button class="filter-btn" data-category="color">Color Grading</button>
+      <button class="filter-btn" data-category="documentary">Documentary</button>
+    </nav>
+  </header>
+
+  <main id="portfolio">
+    <!-- Sample video card -->
+    <div class="video-card" data-category="short">
+      <video src="assets/videos/short1.mp4" muted loop></video>
+      <h3>Short Form Edit</h3>
+    </div>
+
+    <div class="video-card" data-category="gaming">
+      <video src="assets/videos/gaming1.mp4" muted loop></video>
+      <h3>Gaming Montage</h3>
+    </div>
+
+    <div class="video-card" data-category="anime">
+      <video src="assets/videos/anime1.mp4" muted loop></video>
+      <h3>Anime Edit</h3>
+    </div>
+
+    <!-- Add more video cards here -->
+  </main>
+
+  <footer>
+    <p>© 2025 Editkaro.in | Designed by Your Name</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
